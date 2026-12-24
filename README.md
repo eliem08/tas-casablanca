@@ -3,7 +3,7 @@
 [![Next.js 14](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org/)
 [![Tests](https://img.shields.io/badge/tests-vitest-green)](#testing)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
+[![License: commercial](https://img.shields.io/badge/License-commercial-lightgrey)](#license)
 
 An interactive, deployment-ready demo of a **Truck Appointment System (TAS)** for the Port of Casablanca — the lever Moroccan press coverage and local research both point to as the #1 fix for the port's landside congestion crisis.
 
@@ -356,6 +356,20 @@ npm test
 
 Suites cover: optimizer feasibility (every request assigned, per-gate capacity respected, determinism, optimized ≤ baseline peak load, terminal preference, horizon day), annealing (beats-or-matches greedy on cost, determinism, capacity), replanning (confirmed slots frozen, no-show frees slot, late re-placement, no placements in the past, determinism), CSV (header, row count, quoting, slot geometry, status values), horizon (7-day coverage, per-day capacity, week aggregation, determinism), predictor monotonicity and bounds, simulation sanity (metrics in range, TAS improves on baseline for the reference seed, paired no-show comparison), exact solver (matches brute force on tiny instances, proves optimality, never exceeds heuristic cost, capacity, cap enforcement, honest not-proven reporting, determinism), stochastic planning (deterministic scenarios, full-shown equivalence, chosen never worse than deterministic on expected cost, valid overflow frequencies, determinism), Pareto (non-domination, ordering property, endpoints, complete plans, determinism), statistics (t critical values, batch-means CI properties, Little's Law pass/fail, validation determinism), pricing (tier ordering, surcharge, demand shift, zero-price edge case, window-length preservation, determinism), formulation (complete blocks, verified citations, method guarantees).
 
+## Work with us
+
+TAS Casablanca is part of a suite of port-operations tools built around the Port of Casablanca: truck appointments
+([TAS](https://github.com/eliem08/tas-casablanca)), gate automation ([GateWatch](https://github.com/eliem08/gatewatch)),
+berth and yard planning ([BerthWise](https://github.com/eliem08/berthwise)), a digital twin
+([PortTwin](https://github.com/eliem08/porttwin)), and a unified platform demo ([Port Ops](https://github.com/eliem08/port-ops-mvp)).
+
+It is offered to port authorities, terminal operators and logistics integrators as a **paid pilot**: calibration on
+your own data, integration with your terminal and gate systems, and a measured before/after on your operations.
+[Request a pilot conversation](https://github.com/eliem08/tas-casablanca/issues/new?title=TAS%20Casablanca%20pilot&labels=sales).
+
 ## License
 
-MIT.
+Proprietary. Copyright (c) 2026 Ilyass Emssaad. The source is published so that prospective customers can evaluate it:
+you may run it for 30 days on test or simulated data. Any other use, including deployment on real port operations,
+needs a written agreement. See [LICENSE](LICENSE). Versions published before this change remain under the MIT licence
+they shipped with.
